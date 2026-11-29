@@ -11,3 +11,5 @@ Made by
 ### **Muhammad Ibrahim AI-201**
 ### **Ali Muhammad AI-203**
 ### **Muhammad Gulab AI-204**
+
+## 3. Machine learning (Practical)
