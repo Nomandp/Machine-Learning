@@ -50,7 +50,7 @@ This project was collaboratively developed by the following students:
 
 This folder contains practical lab exercises, Python programming implementations, experiments, and other laboratory tasks completed throughout the Machine Learning course.
 
-**Folder:** `Lab Practicals`
+**Folder:** `Machine Learning (Practical)`
 
 ## Technologies & Tools
 
