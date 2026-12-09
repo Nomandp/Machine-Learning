@@ -13,42 +13,51 @@
 
 ## Repository Overview
 
-This repository contains laboratory practicals, assignments, and machine learning projects completed as part of the **Machine Learning (Practical) [AI-3202]** course.
-
-It serves as a collection of practical implementations, experiments, and projects developed to gain hands-on experience with machine learning concepts and techniques.
+This repository contains lab practicals, assignments, and machine learning projects completed as part of the Machine Learning (Practical) [AI-3202] course.
 
 ## Repository Contents
 
-### 1. Lab 07 – Open-Ended Lab Project
+### 1. Lab 07 – Health Risk Classification
+A machine learning project for classifying health risks using data analysis and classification techniques.
 
-**Health Risk Classification**
+**Notebook:** [Health Risk Classification](https://github.com/Nomandp/Machine-Learning/blob/main/Health_Risk_Classification%20%282%29.ipynb)
 
-A machine learning project focused on classifying health risks using data analysis and machine learning techniques.
+### 2. Student Performance Prediction and Early Warning System
+A machine learning project designed to predict students' academic performance and identify students at academic risk.
 
-**Project File:**
-- [Health Risk Classification – Jupyter Notebook](https://github.com/Nomandp/Machine-Learning/blob/main/Health_Risk_Classification%20%282%29.ipynb)
+**Folder:** `AI Powered Student Performance Prediction And Early Warning System`
 
-### 2. AI Powered Student Performance Prediction And Early Warning System
+**Team Members:**
+- Noman Ali (AI-202)
+- Muhammad Ibrahim (AI-201)
+- Ali Muhammad (AI-203)
+- Muhammad Gulab (AI-204)
 
-A machine learning-based project designed to predict students' academic performance and identify students who may be at academic risk through an early warning system.
+### 3. Assignment – Complex Computing Problem
 
-**Project Folder:**
-`AI Powered Student Performance Prediction And Early Warning System`
+**Title:** Multi-Model Ensemble for Noisy Data Classification
 
-**Group Project – Team Members**
+**Marks:** 5
 
-This project was collaboratively developed by the following students:
+**CLO:** CLO 2 – Develop a reasonable-size project using suitable machine learning techniques.
 
-| No. | Student Name | Roll No. |
-|---|---|---|
-| 1 | Noman Ali | AI-202 |
-| 2 | Muhammad Ibrahim | AI-201 |
-| 3 | Ali Muhammad | AI-203 |
-| 4 | Muhammad Gulab | AI-204 |
+This assignment focuses on handling noisy real-world datasets and improving classification performance using ensemble learning.
 
-### 3. Lab Practicals
+**Key Tasks:**
+- Data preprocessing and handling missing values, noise, and outliers.
+- Feature normalization and selection.
+- Training Decision Tree, Naïve Bayes, and Support Vector Machine models.
+- Applying Bagging or Boosting.
+- Evaluating accuracy, precision, recall, and F1-score.
+- Plotting confusion matrices and analyzing overfitting.
 
-This folder contains practical lab exercises, Python programming implementations, experiments, and other laboratory tasks completed throughout the Machine Learning course.
+**Deliverables:**
+- Jupyter Notebook (`.ipynb`) with implementation and visualizations.
+- Short report (1–2 pages) explaining preprocessing, model comparison, observations, and conclusion.
+
+### 4. Lab Practicals
+
+Contains Python programming exercises, machine learning experiments, and laboratory tasks.
 
 **Folder:** `Machine Learning (Practical)`
 
@@ -57,19 +66,13 @@ This folder contains practical lab exercises, Python programming implementations
 - Python
 - Jupyter Notebook
 - Google Colab
-- Machine Learning Libraries
+- Scikit-learn
+- Pandas & NumPy
+- Matplotlib & Seaborn
 
-## Course Objectives
+## Purpose
 
-- Understand fundamental machine learning concepts.
-- Implement machine learning algorithms using Python.
-- Perform practical experiments and data analysis.
-- Develop real-world machine learning projects.
-- Gain hands-on experience with machine learning tools and libraries.
-
-## Purpose of Repository
-
-The purpose of this repository is to maintain and organize all practical work, laboratory assignments, and projects completed during the Machine Learning course in one place.
+To organize and maintain all machine learning practicals, assignments, experiments, and projects in one repository while developing practical machine learning skills.
 
 ---
 
