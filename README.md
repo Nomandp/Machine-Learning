@@ -20,15 +20,11 @@ This repository contains lab practicals, assignments, and machine learning proje
 ### 1. Lab 07 – Health Risk Classification
 A machine learning project for classifying health risks using data analysis and classification techniques.
 
-**Notebook:** [Health Risk Classification](https://github.com/Nomandp/Machine-Learning/blob/main/Health_Risk_Classification%20%282%29.ipynb)
-
 ### 2. Student Performance Prediction and Early Warning System
 A machine learning project designed to predict students' academic performance and identify students at academic risk.
 
-**Folder:** `AI Powered Student Performance Prediction And Early Warning System`
-
 **Team Members:**
-- Noman Ali (AI-202)
+- Noman Ali (AI-202) (Team Leader)
 - Muhammad Ibrahim (AI-201)
 - Ali Muhammad (AI-203)
 - Muhammad Gulab (AI-204)
@@ -36,10 +32,6 @@ A machine learning project designed to predict students' academic performance an
 ### 3. Assignment – Complex Computing Problem
 
 **Title:** Multi-Model Ensemble for Noisy Data Classification
-
-**Marks:** 5
-
-**CLO:** CLO 2 – Develop a reasonable-size project using suitable machine learning techniques.
 
 This assignment focuses on handling noisy real-world datasets and improving classification performance using ensemble learning.
 
@@ -50,10 +42,6 @@ This assignment focuses on handling noisy real-world datasets and improving clas
 - Applying Bagging or Boosting.
 - Evaluating accuracy, precision, recall, and F1-score.
 - Plotting confusion matrices and analyzing overfitting.
-
-**Deliverables:**
-- Jupyter Notebook (`.ipynb`) with implementation and visualizations.
-- Short report (1–2 pages) explaining preprocessing, model comparison, observations, and conclusion.
 
 ### 4. Lab Practicals
 
