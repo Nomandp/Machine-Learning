@@ -115,7 +115,7 @@ In this lab, three hand gestures—`Open`, `Close`, and `Pointer`—were classif
 - [lab13_confusion_matrix.png](lab13_confusion_matrix.png) — Random Forest confusion matrix
 - [lab13_model_comparison.png](lab13_model_comparison.png) — Classifier accuracy & inference latency comparison
 - [lab13_output.png](lab13_output.png) — Simulated AR interaction overlay output
-- [Lab13_Report.pdf](Lab13_Report.pdf) / [Lab13_Report.docx](Lab13_Report.docx) — Simple white-and-black academic report
+- [Lab13_Report.pdf](Lab13_Report.pdf) / [Lab13_Report.docx](Lab13_Report.docx) — 
 
 ## Technologies
 
