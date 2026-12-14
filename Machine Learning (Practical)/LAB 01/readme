@@ -1,1 +1,51 @@
+# Machine Learning (Practical) [AI-3202]
 
+**Student:** Noman Ali (`24F-AI-202`)  
+**Program:** BS Artificial Intelligence (5th Semester, 3rd Year, Batch 2024-F)  
+**Institution:** Dawood University of Engineering & Technology (DUET), Karachi  
+**Instructor:** Engr. Hamza Farooqui  
+
+---
+
+## Repository Overview
+
+This repository contains practical lab implementations, Jupyter notebooks, and formal reports for the **Machine Learning (Practical) [AI-3202]** course.
+
+| Lab # | Title | Dataset | Key Techniques & Algorithms |
+| :--- | :--- | :--- | :--- |
+| **Lab 01** | Data Preprocessing | Titanic (`Train.csv`) | Mean Imputation, Binary Mapping, One-Hot Encoding, `StandardScaler`, Train-Test Split |
+| **Lab 02** | Simple & Multiple Linear Regression | Scikit-Learn Diabetes | Univariate & Multivariate Linear Regression, Correlation Heatmaps, Pair Plots, Residual Analysis |
+| **Lab 03** | Logistic Regression | Scikit-Learn Breast Cancer | Exploratory Data Analysis (EDA), Feature Standardization, Binary Classification, Confusion Matrix |
+
+---
+
+## Lab Summaries
+
+### Lab # 01: Data Preprocessing
+* **Objective:** Clean, encode, scale, and partition raw tabular data for supervised machine learning.
+* **Workflow:**
+  1. **Dataset Cleaning:** Inspected null values across 12 columns; imputed missing `Age` values (177 entries) with the column mean and dropped rows with missing `Embarked` values (2 entries).
+  2. **Categorical Encoding:** Mapped `Sex` to binary integers (`0` for male, `1` for female) and applied One-Hot Encoding (`pd.get_dummies`) to `Embarked`.
+  3. **Feature Scaling & Splitting:** Standardized selected predictors (`Age`, `Fare`, `Sex`, `Pclass`) using `StandardScaler` and performed an 80/20 train-test split (`random_state=42`).
+
+### Lab # 02: Simple and Multiple Linear Regression
+* **Objective:** Model continuous disease progression and evaluate predictive improvement from univariate to multivariate regression.
+* **Workflow:**
+  1. **Simple Linear Regression:** Modeled disease progression using Body Mass Index (`bmi`) as a single predictor ($r = 0.5865$, $\text{MSE} = 4061.83$, $R^2 = 0.2334$).
+  2. **Multivariate Linear Regression:** Extended the model across all 10 baseline physiological features (`age`, `sex`, `bmi`, `bp`, `s1`–`s6`) with correlation heatmaps, pair plots, and residual diagnostics.
+
+### Lab # 03: Logistic Regression
+* **Objective:** Build and evaluate a binary classification pipeline to distinguish malignant and benign tumors.
+* **Workflow:**
+  1. **Exploratory Data Analysis:** Checked for missing values, plotted feature distributions, and analyzed class balance.
+  2. **Preprocessing & Training:** Split the Breast Cancer dataset (80/20, `random_state=42`), applied `StandardScaler`, and trained `LogisticRegression(max_iter=1000)`.
+  3. **Evaluation:** Assessed model performance using Accuracy Score, Confusion Matrix, Precision, Recall, and F1-Score.
+
+---
+
+## Getting Started
+
+### Prerequisites
+Install the required Python dependencies:
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
