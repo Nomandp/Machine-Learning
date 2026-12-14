@@ -28,6 +28,7 @@ A machine learning project designed to predict students' academic performance an
 - Muhammad Ibrahim (AI-201)
 - Ali Muhammad (AI-203)
 - Muhammad Gulab (AI-204)
+Link: https://machine-learning-eosin.vercel.app/
 
 ### 3. Assignment – Complex Computing Problem
 
