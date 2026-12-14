@@ -100,7 +100,7 @@ In this lab, a pretrained YOLOv8n ONNX detector was integrated into a simulated 
 - [lab12_scene.png](lab12_scene.png) — Input camera scene image
 - [lab12_output.png](lab12_output.png) — AR overlay simulation output image
 - [lab12_latency.png](lab12_latency.png) — Resolution vs. latency & FPS chart
-- [Lab12_Report.pdf](Lab12_Report.pdf) / [Lab12_Report_MaleScene.docx](Lab12_Report_MaleScene.docx) — Simple white-and-black academic report
+- [Lab12_Report.pdf](Lab12_Report.pdf) / [Lab12_Report_MaleScene.docx](Lab12_Report_MaleScene.docx)
 
 ## Technologies
 
